@@ -551,3 +551,4 @@ MIT
 
 Testing Shipcheck.
 Testing Shipcheck 2.0.
+Testing ShipCheck 3.0.
