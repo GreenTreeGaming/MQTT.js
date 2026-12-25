@@ -548,3 +548,5 @@ MQTT.js is only possible due to the excellent work of the following contributors
 ## License
 
 MIT
+
+Testing Shipcheck.
